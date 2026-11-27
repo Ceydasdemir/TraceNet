@@ -1,0 +1,79 @@
+======================================================================
+captures/01_baseline_report.pcap
+  IPv4 packets: 52   TraceNet probes/replies: 52   UDP: 9
+  ICMP type/code counts: 0/0 x16, 3/3 x3, 3/4 x1, 8/0 x17, 11/0 x6
+  Echo pairs matched: 16   RTT min/avg/max = 0.008 / 0.025 / 0.050 ms
+  DF-set Echo probes by total length: 1500 B x1, 1400 B x1
+  ICMP 3/4 Frag Needed from 10.18.2.2: next-hop MTU 1400 (quoted datagram 1500 B, DF=True)
+  UDP traceroute probes by TTL: ttl 1 x3, ttl 2 x3, ttl 3 x3
+  Time Exceeded sent by: 10.18.1.1, 10.18.2.2
+  Checksum/padding errors: none
+======================================================================
+captures/02_ping_baseline.pcap
+  IPv4 packets: 40   TraceNet probes/replies: 40   UDP: 0
+  ICMP type/code counts: 0/0 x20, 8/0 x20
+  Echo pairs matched: 20   RTT min/avg/max = 0.025 / 0.029 / 0.036 ms
+  Checksum/padding errors: none
+======================================================================
+captures/03_traceroute_udp.pcap
+  IPv4 packets: 18   TraceNet probes/replies: 18   UDP: 9
+  ICMP type/code counts: 3/3 x3, 11/0 x6
+  UDP traceroute probes by TTL: ttl 1 x3, ttl 2 x3, ttl 3 x3
+  Time Exceeded sent by: 10.18.1.1, 10.18.2.2
+  Checksum/padding errors: none
+======================================================================
+captures/04_traceroute_icmp.pcap
+  IPv4 packets: 18   TraceNet probes/replies: 18   UDP: 0
+  ICMP type/code counts: 0/0 x3, 8/0 x9, 11/0 x6
+  Echo pairs matched: 3   RTT min/avg/max = 0.002 / 0.004 / 0.007 ms
+  Time Exceeded sent by: 10.18.1.1, 10.18.2.2
+  Checksum/padding errors: none
+======================================================================
+captures/05_pmtud_hdrincl_1400.pcap
+  IPv4 packets: 4   TraceNet probes/replies: 4   UDP: 0
+  ICMP type/code counts: 0/0 x1, 3/4 x1, 8/0 x2
+  Echo pairs matched: 1   RTT min/avg/max = 0.010 / 0.010 / 0.010 ms
+  DF-set Echo probes by total length: 1500 B x1, 1400 B x1
+  ICMP 3/4 Frag Needed from 10.18.2.2: next-hop MTU 1400 (quoted datagram 1500 B, DF=True)
+  Checksum/padding errors: none
+======================================================================
+captures/06_pmtud_sockopt_1400.pcap
+  IPv4 packets: 4   TraceNet probes/replies: 4   UDP: 0
+  ICMP type/code counts: 0/0 x1, 3/4 x1, 8/0 x2
+  Echo pairs matched: 1   RTT min/avg/max = 0.014 / 0.014 / 0.014 ms
+  DF-set Echo probes by total length: 1500 B x1, 1400 B x1
+  ICMP 3/4 Frag Needed from 10.18.2.2: next-hop MTU 1400 (quoted datagram 1500 B, DF=True)
+  Checksum/padding errors: none
+======================================================================
+captures/07_pmtud_bottleneck_1280.pcap
+  IPv4 packets: 4   TraceNet probes/replies: 4   UDP: 0
+  ICMP type/code counts: 0/0 x1, 3/4 x1, 8/0 x2
+  Echo pairs matched: 1   RTT min/avg/max = 0.013 / 0.013 / 0.013 ms
+  DF-set Echo probes by total length: 1500 B x1, 1280 B x1
+  ICMP 3/4 Frag Needed from 10.18.2.2: next-hop MTU 1280 (quoted datagram 1500 B, DF=True)
+  Checksum/padding errors: none
+======================================================================
+captures/08_pmtud_icmp_black_hole.pcap
+  IPv4 packets: 24   TraceNet probes/replies: 24   UDP: 0
+  ICMP type/code counts: 0/0 x7, 8/0 x17
+  Echo pairs matched: 7   RTT min/avg/max = 0.002 / 0.014 / 0.029 ms
+  DF-set Echo probes by total length: 1500 B x2, 1442 B x2, 1413 B x2, 1405 B x2, 1401 B x2, 1400 B x1, 1399 B x1, 1398 B x1, 1384 B x1, 1269 B x1, 1038 B x1
+  Checksum/padding errors: none
+======================================================================
+captures/09_packet_loss_10pct.pcap
+  IPv4 packets: 364   TraceNet probes/replies: 364   UDP: 0
+  ICMP type/code counts: 0/0 x182, 8/0 x182
+  Echo pairs matched: 182   RTT min/avg/max = 0.010 / 0.015 / 0.054 ms
+  Checksum/padding errors: none
+======================================================================
+captures/11_dns_block_icmp_ok.pcap
+  IPv4 packets: 10   TraceNet probes/replies: 10   UDP: 0
+  ICMP type/code counts: 0/0 x5, 8/0 x5
+  Echo pairs matched: 5   RTT min/avg/max = 0.024 / 0.031 / 0.034 ms
+  Checksum/padding errors: none
+======================================================================
+captures/12_gateway_blackhole.pcap
+  IPv4 packets: 6   TraceNet probes/replies: 6   UDP: 0
+  ICMP type/code counts: 0/0 x3, 8/0 x3
+  Echo pairs matched: 3   RTT min/avg/max = 0.016 / 0.019 / 0.021 ms
+  Checksum/padding errors: none

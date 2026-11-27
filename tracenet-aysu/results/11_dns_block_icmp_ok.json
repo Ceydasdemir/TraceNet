@@ -1,0 +1,48 @@
+{
+  "target": "10.18.3.2",
+  "sent": 5,
+  "received": 5,
+  "late_replies": 0,
+  "rtt_min_ms": 0.092,
+  "rtt_avg_ms": 0.117,
+  "rtt_max_ms": 0.127,
+  "rtt_mdev_ms": 0.013,
+  "jitter_ms": 0.016,
+  "loss_pct": 0.0,
+  "reply_ttl": 62,
+  "icmp_errors": [],
+  "send_errors": [],
+  "samples": [
+    {
+      "sequence": 1,
+      "rtt_ms": 0.092,
+      "reply_ttl": 62,
+      "error": null
+    },
+    {
+      "sequence": 2,
+      "rtt_ms": 0.127,
+      "reply_ttl": 62,
+      "error": null
+    },
+    {
+      "sequence": 3,
+      "rtt_ms": 0.115,
+      "reply_ttl": 62,
+      "error": null
+    },
+    {
+      "sequence": 4,
+      "rtt_ms": 0.127,
+      "reply_ttl": 62,
+      "error": null
+    },
+    {
+      "sequence": 5,
+      "rtt_ms": 0.123,
+      "reply_ttl": 62,
+      "error": null
+    }
+  ],
+  "reachable": true
+}

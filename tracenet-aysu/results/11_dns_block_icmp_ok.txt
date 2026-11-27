@@ -1,0 +1,13 @@
+PING 10.18.3.2 (raw ICMP Echo)
+  seq=1   ttl=62  rtt=0.092 ms
+  seq=2   ttl=62  rtt=0.127 ms
+  seq=3   ttl=62  rtt=0.115 ms
+  seq=4   ttl=62  rtt=0.127 ms
+  seq=5   ttl=62  rtt=0.123 ms
+--- 10.18.3.2: 5 sent, 5 received, 0.0% loss, 0 late
+rtt min/avg/max/mdev = 0.092/0.117/0.127/0.013 ms, jitter 0.016 ms
+[capture] /home/user/tracenet-probe/captures/11_dns_block_icmp_ok.pcap (1164 bytes)
+UDP/53 datagram blocked by iptables: [Errno 1] Operation not permitted
+Chain OUTPUT (policy ACCEPT 1419 packets, 277K bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+    1    29 DROP       17   --  *      *       0.0.0.0/0            0.0.0.0/0            udp dpt:53 /* tracenet-dns */

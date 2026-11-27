@@ -1,0 +1,89 @@
+{
+  "target": "10.18.3.2",
+  "mode": "icmp",
+  "reached": true,
+  "stop_reason": "destination",
+  "hop_count": 3,
+  "last_responding_hop": {
+    "ttl": 3,
+    "address": "10.18.3.2"
+  },
+  "send_errors": [],
+  "hops": [
+    {
+      "ttl": 1,
+      "responders": [
+        "10.18.1.1"
+      ],
+      "avg_rtt_ms": 0.111,
+      "loss_pct": 0.0,
+      "probes": [
+        {
+          "responder": "10.18.1.1",
+          "rtt_ms": 0.071,
+          "icmp": "time-exceeded"
+        },
+        {
+          "responder": "10.18.1.1",
+          "rtt_ms": 0.121,
+          "icmp": "time-exceeded"
+        },
+        {
+          "responder": "10.18.1.1",
+          "rtt_ms": 0.142,
+          "icmp": "time-exceeded"
+        }
+      ]
+    },
+    {
+      "ttl": 2,
+      "responders": [
+        "10.18.2.2"
+      ],
+      "avg_rtt_ms": 0.038,
+      "loss_pct": 0.0,
+      "probes": [
+        {
+          "responder": "10.18.2.2",
+          "rtt_ms": 0.023,
+          "icmp": "time-exceeded"
+        },
+        {
+          "responder": "10.18.2.2",
+          "rtt_ms": 0.04,
+          "icmp": "time-exceeded"
+        },
+        {
+          "responder": "10.18.2.2",
+          "rtt_ms": 0.052,
+          "icmp": "time-exceeded"
+        }
+      ]
+    },
+    {
+      "ttl": 3,
+      "responders": [
+        "10.18.3.2"
+      ],
+      "avg_rtt_ms": 0.027,
+      "loss_pct": 0.0,
+      "probes": [
+        {
+          "responder": "10.18.3.2",
+          "rtt_ms": 0.021,
+          "icmp": "echo-reply"
+        },
+        {
+          "responder": "10.18.3.2",
+          "rtt_ms": 0.028,
+          "icmp": "echo-reply"
+        },
+        {
+          "responder": "10.18.3.2",
+          "rtt_ms": 0.032,
+          "icmp": "echo-reply"
+        }
+      ]
+    }
+  ]
+}

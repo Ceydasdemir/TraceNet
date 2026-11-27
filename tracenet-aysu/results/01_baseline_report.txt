@@ -1,0 +1,33 @@
+=== TraceNet probe report for 10.18.3.2 (2.6 s) ===
+default route: via 10.18.1.1 dev eth0 metric 100
+
+[gateway 10.18.1.1] loss 0.0%, avg rtt 0.106 ms
+
+PING 10.18.3.2 (raw ICMP Echo)
+  seq=1   ttl=62  rtt=0.028 ms
+  seq=2   ttl=62  rtt=0.113 ms
+  seq=3   ttl=62  rtt=0.123 ms
+  seq=4   ttl=62  rtt=0.097 ms
+  seq=5   ttl=62  rtt=0.093 ms
+  seq=6   ttl=62  rtt=0.131 ms
+  seq=7   ttl=62  rtt=0.112 ms
+  seq=8   ttl=62  rtt=0.096 ms
+  seq=9   ttl=62  rtt=0.257 ms
+  seq=10  ttl=62  rtt=0.097 ms
+--- 10.18.3.2: 10 sent, 10 received, 0.0% loss, 0 late
+rtt min/avg/max/mdev = 0.028/0.115/0.257/0.054 ms, jitter 0.058 ms
+
+TRACEROUTE to 10.18.3.2 (UDP mode)
+  1  10.18.1.1  0.082 ms  0.082 ms  0.096 ms
+  2  10.18.2.2  0.028 ms  0.039 ms  0.047 ms
+  3  10.18.3.2  0.026 ms  0.036 ms  0.043 ms
+--- stop: destination, reached=True
+
+PMTUD to 10.18.3.2 (mode=hdrincl, egress eth0 MTU 1500)
+   1. size 1500  -> frag-needed   ICMP 3/4 next-hop MTU 1400 (quoted len 1500, DF=True) from 10.18.2.2
+   2. size 1400  -> ok            echo reply in 0.018 ms
+--- Path MTU = 1400 bytes (method: icmp-frag-needed, max ICMP payload 1372)
+    bottleneck reported by 10.18.2.2
+
+TNDP metric values: {'0x10': 0, '0x11': 0, '0x12': 1400}
+[capture] /home/user/tracenet-probe/captures/01_baseline_report.pcap (10312 bytes)

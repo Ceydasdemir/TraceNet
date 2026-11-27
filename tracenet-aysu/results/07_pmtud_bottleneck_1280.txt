@@ -1,0 +1,6 @@
+PMTUD to 10.18.3.2 (mode=hdrincl, egress eth0 MTU 1500)
+   1. size 1500  -> frag-needed   ICMP 3/4 next-hop MTU 1280 (quoted len 1500, DF=True) from 10.18.2.2
+   2. size 1280  -> ok            echo reply in 0.029 ms
+--- Path MTU = 1280 bytes (method: icmp-frag-needed, max ICMP payload 1252)
+    bottleneck reported by 10.18.2.2
+[capture] /home/user/tracenet-probe/captures/07_pmtud_bottleneck_1280.pcap (4780 bytes)

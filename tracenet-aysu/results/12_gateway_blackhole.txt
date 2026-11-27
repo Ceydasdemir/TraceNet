@@ -1,0 +1,23 @@
+=== TraceNet probe report for 10.18.3.2 (1.2 s) ===
+default route: BLACKHOLE (dev *) metric 0
+default route: via 10.18.1.1 dev eth0 metric 100
+
+[gateway 10.18.1.1] loss 0.0%, avg rtt 0.107 ms
+
+PING 10.18.3.2 (raw ICMP Echo)
+  seq=1   send failed: EINVAL
+  seq=2   send failed: EINVAL
+  seq=3   send failed: EINVAL
+  seq=4   send failed: EINVAL
+  seq=5   send failed: EINVAL
+--- 10.18.3.2: 5 sent, 0 received, 100.0% loss, 0 late
+
+TRACEROUTE to 10.18.3.2 (UDP mode)
+--- stop: send-error EINVAL, reached=False
+
+PMTUD to 10.18.3.2 (mode=hdrincl, egress None MTU None)
+   1. size 1500  -> error         no route: EINVAL
+--- Path MTU could not be determined
+
+TNDP metric values: {'0x11': 100}
+[capture] /home/user/tracenet-probe/captures/12_gateway_blackhole.pcap (708 bytes)

@@ -1,0 +1,147 @@
+{
+  "target": "10.18.3.2",
+  "started_at": 1795526317.5278435,
+  "duration_s": 1.202,
+  "default_routes": [
+    {
+      "iface": "*",
+      "gateway": null,
+      "metric": 0,
+      "type": "blackhole"
+    },
+    {
+      "iface": "eth0",
+      "gateway": "10.18.1.1",
+      "metric": 100,
+      "type": "gateway"
+    }
+  ],
+  "default_route_blackholed": true,
+  "gateway": "10.18.1.1",
+  "gateway_ping": {
+    "target": "10.18.1.1",
+    "sent": 3,
+    "received": 3,
+    "late_replies": 0,
+    "rtt_min_ms": 0.082,
+    "rtt_avg_ms": 0.107,
+    "rtt_max_ms": 0.131,
+    "rtt_mdev_ms": 0.02,
+    "jitter_ms": 0.036,
+    "loss_pct": 0.0,
+    "reply_ttl": 64,
+    "icmp_errors": [],
+    "send_errors": [],
+    "samples": [
+      {
+        "sequence": 1,
+        "rtt_ms": 0.082,
+        "reply_ttl": 64,
+        "error": null
+      },
+      {
+        "sequence": 2,
+        "rtt_ms": 0.131,
+        "reply_ttl": 64,
+        "error": null
+      },
+      {
+        "sequence": 3,
+        "rtt_ms": 0.108,
+        "reply_ttl": 64,
+        "error": null
+      }
+    ],
+    "reachable": true
+  },
+  "target_ping": {
+    "target": "10.18.3.2",
+    "sent": 5,
+    "received": 0,
+    "late_replies": 0,
+    "rtt_min_ms": null,
+    "rtt_avg_ms": null,
+    "rtt_max_ms": null,
+    "rtt_mdev_ms": null,
+    "jitter_ms": null,
+    "loss_pct": 100.0,
+    "reply_ttl": null,
+    "icmp_errors": [],
+    "send_errors": [
+      "EINVAL",
+      "EINVAL",
+      "EINVAL",
+      "EINVAL",
+      "EINVAL"
+    ],
+    "samples": [
+      {
+        "sequence": 1,
+        "rtt_ms": null,
+        "reply_ttl": null,
+        "error": "send failed: EINVAL"
+      },
+      {
+        "sequence": 2,
+        "rtt_ms": null,
+        "reply_ttl": null,
+        "error": "send failed: EINVAL"
+      },
+      {
+        "sequence": 3,
+        "rtt_ms": null,
+        "reply_ttl": null,
+        "error": "send failed: EINVAL"
+      },
+      {
+        "sequence": 4,
+        "rtt_ms": null,
+        "reply_ttl": null,
+        "error": "send failed: EINVAL"
+      },
+      {
+        "sequence": 5,
+        "rtt_ms": null,
+        "reply_ttl": null,
+        "error": "send failed: EINVAL"
+      }
+    ],
+    "reachable": false
+  },
+  "traceroute": {
+    "target": "10.18.3.2",
+    "mode": "udp",
+    "reached": false,
+    "stop_reason": "send-error EINVAL",
+    "hop_count": null,
+    "last_responding_hop": null,
+    "send_errors": [
+      "EINVAL"
+    ],
+    "hops": []
+  },
+  "pmtud": {
+    "target": "10.18.3.2",
+    "mode": "hdrincl",
+    "pmtu": null,
+    "method": "failed",
+    "interface": null,
+    "interface_mtu": null,
+    "bottleneck_router": null,
+    "icmp_black_hole_suspected": false,
+    "steps": [
+      {
+        "size": 1500,
+        "outcome": "error",
+        "detail": "no route: EINVAL",
+        "reporter": null,
+        "next_hop_mtu": null
+      }
+    ],
+    "max_icmp_payload": null
+  },
+  "tndp_metrics": {
+    "0x11": 100
+  },
+  "errors": []
+}

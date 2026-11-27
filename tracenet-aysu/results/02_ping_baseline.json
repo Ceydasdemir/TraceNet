@@ -1,0 +1,138 @@
+{
+  "target": "10.18.3.2",
+  "sent": 20,
+  "received": 20,
+  "late_replies": 0,
+  "rtt_min_ms": 0.089,
+  "rtt_avg_ms": 0.115,
+  "rtt_max_ms": 0.291,
+  "rtt_mdev_ms": 0.042,
+  "jitter_ms": 0.028,
+  "loss_pct": 0.0,
+  "reply_ttl": 62,
+  "icmp_errors": [],
+  "send_errors": [],
+  "samples": [
+    {
+      "sequence": 1,
+      "rtt_ms": 0.089,
+      "reply_ttl": 62,
+      "error": null
+    },
+    {
+      "sequence": 2,
+      "rtt_ms": 0.102,
+      "reply_ttl": 62,
+      "error": null
+    },
+    {
+      "sequence": 3,
+      "rtt_ms": 0.129,
+      "reply_ttl": 62,
+      "error": null
+    },
+    {
+      "sequence": 4,
+      "rtt_ms": 0.099,
+      "reply_ttl": 62,
+      "error": null
+    },
+    {
+      "sequence": 5,
+      "rtt_ms": 0.098,
+      "reply_ttl": 62,
+      "error": null
+    },
+    {
+      "sequence": 6,
+      "rtt_ms": 0.291,
+      "reply_ttl": 62,
+      "error": null
+    },
+    {
+      "sequence": 7,
+      "rtt_ms": 0.118,
+      "reply_ttl": 62,
+      "error": null
+    },
+    {
+      "sequence": 8,
+      "rtt_ms": 0.113,
+      "reply_ttl": 62,
+      "error": null
+    },
+    {
+      "sequence": 9,
+      "rtt_ms": 0.102,
+      "reply_ttl": 62,
+      "error": null
+    },
+    {
+      "sequence": 10,
+      "rtt_ms": 0.1,
+      "reply_ttl": 62,
+      "error": null
+    },
+    {
+      "sequence": 11,
+      "rtt_ms": 0.099,
+      "reply_ttl": 62,
+      "error": null
+    },
+    {
+      "sequence": 12,
+      "rtt_ms": 0.097,
+      "reply_ttl": 62,
+      "error": null
+    },
+    {
+      "sequence": 13,
+      "rtt_ms": 0.114,
+      "reply_ttl": 62,
+      "error": null
+    },
+    {
+      "sequence": 14,
+      "rtt_ms": 0.098,
+      "reply_ttl": 62,
+      "error": null
+    },
+    {
+      "sequence": 15,
+      "rtt_ms": 0.113,
+      "reply_ttl": 62,
+      "error": null
+    },
+    {
+      "sequence": 16,
+      "rtt_ms": 0.112,
+      "reply_ttl": 62,
+      "error": null
+    },
+    {
+      "sequence": 17,
+      "rtt_ms": 0.119,
+      "reply_ttl": 62,
+      "error": null
+    },
+    {
+      "sequence": 18,
+      "rtt_ms": 0.097,
+      "reply_ttl": 62,
+      "error": null
+    },
+    {
+      "sequence": 19,
+      "rtt_ms": 0.1,
+      "reply_ttl": 62,
+      "error": null
+    },
+    {
+      "sequence": 20,
+      "rtt_ms": 0.101,
+      "reply_ttl": 62,
+      "error": null
+    }
+  ],
+  "reachable": true
+}

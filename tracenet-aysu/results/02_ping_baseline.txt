@@ -1,0 +1,24 @@
+PING 10.18.3.2 (raw ICMP Echo)
+  seq=1   ttl=62  rtt=0.089 ms
+  seq=2   ttl=62  rtt=0.102 ms
+  seq=3   ttl=62  rtt=0.129 ms
+  seq=4   ttl=62  rtt=0.099 ms
+  seq=5   ttl=62  rtt=0.098 ms
+  seq=6   ttl=62  rtt=0.291 ms
+  seq=7   ttl=62  rtt=0.118 ms
+  seq=8   ttl=62  rtt=0.113 ms
+  seq=9   ttl=62  rtt=0.102 ms
+  seq=10  ttl=62  rtt=0.100 ms
+  seq=11  ttl=62  rtt=0.099 ms
+  seq=12  ttl=62  rtt=0.097 ms
+  seq=13  ttl=62  rtt=0.114 ms
+  seq=14  ttl=62  rtt=0.098 ms
+  seq=15  ttl=62  rtt=0.113 ms
+  seq=16  ttl=62  rtt=0.112 ms
+  seq=17  ttl=62  rtt=0.119 ms
+  seq=18  ttl=62  rtt=0.097 ms
+  seq=19  ttl=62  rtt=0.100 ms
+  seq=20  ttl=62  rtt=0.101 ms
+--- 10.18.3.2: 20 sent, 20 received, 0.0% loss, 0 late
+rtt min/avg/max/mdev = 0.089/0.115/0.291/0.042 ms, jitter 0.028 ms
+[capture] /home/user/tracenet-probe/captures/02_ping_baseline.pcap (4584 bytes)

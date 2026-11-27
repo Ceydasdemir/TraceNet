@@ -1,0 +1,15 @@
+PMTUD to 10.18.3.2 (mode=hdrincl, egress eth0 MTU 1500)
+   1. size 1500  -> timeout       no answer after 2 attempt(s)
+   2. size 576   -> ok            baseline: echo reply in 0.101 ms
+   3. size 1038  -> ok            echo reply in 0.016 ms
+   4. size 1269  -> ok            echo reply in 0.010 ms
+   5. size 1384  -> ok            echo reply in 0.009 ms
+   6. size 1442  -> timeout       no answer after 2 attempt(s)
+   7. size 1413  -> timeout       no answer after 2 attempt(s)
+   8. size 1398  -> ok            echo reply in 0.084 ms
+   9. size 1405  -> timeout       no answer after 2 attempt(s)
+  10. size 1401  -> timeout       no answer after 2 attempt(s)
+  11. size 1399  -> ok            echo reply in 0.084 ms
+  12. size 1400  -> ok            echo reply in 0.012 ms
+--- Path MTU = 1400 bytes (method: probe-search, max ICMP payload 1372), ICMP black hole suspected
+[capture] /home/user/tracenet-probe/captures/08_pmtud_icmp_black_hole.pcap (31994 bytes)

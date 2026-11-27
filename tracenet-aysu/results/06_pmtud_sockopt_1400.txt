@@ -1,0 +1,6 @@
+PMTUD to 10.18.3.2 (mode=sockopt, egress eth0 MTU 1500)
+   1. size 1500  -> frag-needed   ICMP 3/4 next-hop MTU 1400 (quoted len 1500, DF=True) from 10.18.2.2
+   2. size 1400  -> ok            echo reply in 0.032 ms
+--- Path MTU = 1400 bytes (method: icmp-frag-needed, max ICMP payload 1372)
+    bottleneck reported by 10.18.2.2
+[capture] /home/user/tracenet-probe/captures/06_pmtud_sockopt_1400.pcap (5020 bytes)

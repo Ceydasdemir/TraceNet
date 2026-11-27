@@ -1,0 +1,27 @@
+{
+  "target": "10.18.3.2",
+  "mode": "hdrincl",
+  "pmtu": 1400,
+  "method": "icmp-frag-needed",
+  "interface": "eth0",
+  "interface_mtu": 1500,
+  "bottleneck_router": "10.18.2.2",
+  "icmp_black_hole_suspected": false,
+  "steps": [
+    {
+      "size": 1500,
+      "outcome": "frag-needed",
+      "detail": "ICMP 3/4 next-hop MTU 1400 (quoted len 1500, DF=True)",
+      "reporter": "10.18.2.2",
+      "next_hop_mtu": 1400
+    },
+    {
+      "size": 1400,
+      "outcome": "ok",
+      "detail": "echo reply in 0.021 ms",
+      "reporter": null,
+      "next_hop_mtu": null
+    }
+  ],
+  "max_icmp_payload": 1372
+}

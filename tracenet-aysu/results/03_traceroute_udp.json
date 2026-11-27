@@ -1,0 +1,89 @@
+{
+  "target": "10.18.3.2",
+  "mode": "udp",
+  "reached": true,
+  "stop_reason": "destination",
+  "hop_count": 3,
+  "last_responding_hop": {
+    "ttl": 3,
+    "address": "10.18.3.2"
+  },
+  "send_errors": [],
+  "hops": [
+    {
+      "ttl": 1,
+      "responders": [
+        "10.18.1.1"
+      ],
+      "avg_rtt_ms": 0.099,
+      "loss_pct": 0.0,
+      "probes": [
+        {
+          "responder": "10.18.1.1",
+          "rtt_ms": 0.069,
+          "icmp": "time-exceeded"
+        },
+        {
+          "responder": "10.18.1.1",
+          "rtt_ms": 0.106,
+          "icmp": "time-exceeded"
+        },
+        {
+          "responder": "10.18.1.1",
+          "rtt_ms": 0.123,
+          "icmp": "time-exceeded"
+        }
+      ]
+    },
+    {
+      "ttl": 2,
+      "responders": [
+        "10.18.2.2"
+      ],
+      "avg_rtt_ms": 0.044,
+      "loss_pct": 0.0,
+      "probes": [
+        {
+          "responder": "10.18.2.2",
+          "rtt_ms": 0.029,
+          "icmp": "time-exceeded"
+        },
+        {
+          "responder": "10.18.2.2",
+          "rtt_ms": 0.041,
+          "icmp": "time-exceeded"
+        },
+        {
+          "responder": "10.18.2.2",
+          "rtt_ms": 0.061,
+          "icmp": "time-exceeded"
+        }
+      ]
+    },
+    {
+      "ttl": 3,
+      "responders": [
+        "10.18.3.2"
+      ],
+      "avg_rtt_ms": 0.049,
+      "loss_pct": 0.0,
+      "probes": [
+        {
+          "responder": "10.18.3.2",
+          "rtt_ms": 0.026,
+          "icmp": "port-unreachable"
+        },
+        {
+          "responder": "10.18.3.2",
+          "rtt_ms": 0.035,
+          "icmp": "port-unreachable"
+        },
+        {
+          "responder": "10.18.3.2",
+          "rtt_ms": 0.085,
+          "icmp": "port-unreachable"
+        }
+      ]
+    }
+  ]
+}

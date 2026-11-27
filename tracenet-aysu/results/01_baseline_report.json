@@ -1,0 +1,263 @@
+{
+  "target": "10.18.3.2",
+  "started_at": 1795526281.9515388,
+  "duration_s": 2.606,
+  "default_routes": [
+    {
+      "iface": "eth0",
+      "gateway": "10.18.1.1",
+      "metric": 100,
+      "type": "gateway"
+    }
+  ],
+  "default_route_blackholed": false,
+  "gateway": "10.18.1.1",
+  "gateway_ping": {
+    "target": "10.18.1.1",
+    "sent": 5,
+    "received": 5,
+    "late_replies": 0,
+    "rtt_min_ms": 0.084,
+    "rtt_avg_ms": 0.106,
+    "rtt_max_ms": 0.138,
+    "rtt_mdev_ms": 0.019,
+    "jitter_ms": 0.024,
+    "loss_pct": 0.0,
+    "reply_ttl": 64,
+    "icmp_errors": [],
+    "send_errors": [],
+    "samples": [
+      {
+        "sequence": 1,
+        "rtt_ms": 0.084,
+        "reply_ttl": 64,
+        "error": null
+      },
+      {
+        "sequence": 2,
+        "rtt_ms": 0.115,
+        "reply_ttl": 64,
+        "error": null
+      },
+      {
+        "sequence": 3,
+        "rtt_ms": 0.096,
+        "reply_ttl": 64,
+        "error": null
+      },
+      {
+        "sequence": 4,
+        "rtt_ms": 0.095,
+        "reply_ttl": 64,
+        "error": null
+      },
+      {
+        "sequence": 5,
+        "rtt_ms": 0.138,
+        "reply_ttl": 64,
+        "error": null
+      }
+    ],
+    "reachable": true
+  },
+  "target_ping": {
+    "target": "10.18.3.2",
+    "sent": 10,
+    "received": 10,
+    "late_replies": 0,
+    "rtt_min_ms": 0.028,
+    "rtt_avg_ms": 0.115,
+    "rtt_max_ms": 0.257,
+    "rtt_mdev_ms": 0.054,
+    "jitter_ms": 0.058,
+    "loss_pct": 0.0,
+    "reply_ttl": 62,
+    "icmp_errors": [],
+    "send_errors": [],
+    "samples": [
+      {
+        "sequence": 1,
+        "rtt_ms": 0.028,
+        "reply_ttl": 62,
+        "error": null
+      },
+      {
+        "sequence": 2,
+        "rtt_ms": 0.113,
+        "reply_ttl": 62,
+        "error": null
+      },
+      {
+        "sequence": 3,
+        "rtt_ms": 0.123,
+        "reply_ttl": 62,
+        "error": null
+      },
+      {
+        "sequence": 4,
+        "rtt_ms": 0.097,
+        "reply_ttl": 62,
+        "error": null
+      },
+      {
+        "sequence": 5,
+        "rtt_ms": 0.093,
+        "reply_ttl": 62,
+        "error": null
+      },
+      {
+        "sequence": 6,
+        "rtt_ms": 0.131,
+        "reply_ttl": 62,
+        "error": null
+      },
+      {
+        "sequence": 7,
+        "rtt_ms": 0.112,
+        "reply_ttl": 62,
+        "error": null
+      },
+      {
+        "sequence": 8,
+        "rtt_ms": 0.096,
+        "reply_ttl": 62,
+        "error": null
+      },
+      {
+        "sequence": 9,
+        "rtt_ms": 0.257,
+        "reply_ttl": 62,
+        "error": null
+      },
+      {
+        "sequence": 10,
+        "rtt_ms": 0.097,
+        "reply_ttl": 62,
+        "error": null
+      }
+    ],
+    "reachable": true
+  },
+  "traceroute": {
+    "target": "10.18.3.2",
+    "mode": "udp",
+    "reached": true,
+    "stop_reason": "destination",
+    "hop_count": 3,
+    "last_responding_hop": {
+      "ttl": 3,
+      "address": "10.18.3.2"
+    },
+    "send_errors": [],
+    "hops": [
+      {
+        "ttl": 1,
+        "responders": [
+          "10.18.1.1"
+        ],
+        "avg_rtt_ms": 0.087,
+        "loss_pct": 0.0,
+        "probes": [
+          {
+            "responder": "10.18.1.1",
+            "rtt_ms": 0.082,
+            "icmp": "time-exceeded"
+          },
+          {
+            "responder": "10.18.1.1",
+            "rtt_ms": 0.082,
+            "icmp": "time-exceeded"
+          },
+          {
+            "responder": "10.18.1.1",
+            "rtt_ms": 0.096,
+            "icmp": "time-exceeded"
+          }
+        ]
+      },
+      {
+        "ttl": 2,
+        "responders": [
+          "10.18.2.2"
+        ],
+        "avg_rtt_ms": 0.038,
+        "loss_pct": 0.0,
+        "probes": [
+          {
+            "responder": "10.18.2.2",
+            "rtt_ms": 0.028,
+            "icmp": "time-exceeded"
+          },
+          {
+            "responder": "10.18.2.2",
+            "rtt_ms": 0.039,
+            "icmp": "time-exceeded"
+          },
+          {
+            "responder": "10.18.2.2",
+            "rtt_ms": 0.047,
+            "icmp": "time-exceeded"
+          }
+        ]
+      },
+      {
+        "ttl": 3,
+        "responders": [
+          "10.18.3.2"
+        ],
+        "avg_rtt_ms": 0.035,
+        "loss_pct": 0.0,
+        "probes": [
+          {
+            "responder": "10.18.3.2",
+            "rtt_ms": 0.026,
+            "icmp": "port-unreachable"
+          },
+          {
+            "responder": "10.18.3.2",
+            "rtt_ms": 0.036,
+            "icmp": "port-unreachable"
+          },
+          {
+            "responder": "10.18.3.2",
+            "rtt_ms": 0.043,
+            "icmp": "port-unreachable"
+          }
+        ]
+      }
+    ]
+  },
+  "pmtud": {
+    "target": "10.18.3.2",
+    "mode": "hdrincl",
+    "pmtu": 1400,
+    "method": "icmp-frag-needed",
+    "interface": "eth0",
+    "interface_mtu": 1500,
+    "bottleneck_router": "10.18.2.2",
+    "icmp_black_hole_suspected": false,
+    "steps": [
+      {
+        "size": 1500,
+        "outcome": "frag-needed",
+        "detail": "ICMP 3/4 next-hop MTU 1400 (quoted len 1500, DF=True)",
+        "reporter": "10.18.2.2",
+        "next_hop_mtu": 1400
+      },
+      {
+        "size": 1400,
+        "outcome": "ok",
+        "detail": "echo reply in 0.018 ms",
+        "reporter": null,
+        "next_hop_mtu": null
+      }
+    ],
+    "max_icmp_payload": 1372
+  },
+  "tndp_metrics": {
+    "0x10": 0,
+    "0x11": 0,
+    "0x12": 1400
+  },
+  "errors": []
+}

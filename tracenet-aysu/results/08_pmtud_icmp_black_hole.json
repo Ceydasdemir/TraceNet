@@ -1,0 +1,97 @@
+{
+  "target": "10.18.3.2",
+  "mode": "hdrincl",
+  "pmtu": 1400,
+  "method": "probe-search",
+  "interface": "eth0",
+  "interface_mtu": 1500,
+  "bottleneck_router": null,
+  "icmp_black_hole_suspected": true,
+  "steps": [
+    {
+      "size": 1500,
+      "outcome": "timeout",
+      "detail": "no answer after 2 attempt(s)",
+      "reporter": null,
+      "next_hop_mtu": null
+    },
+    {
+      "size": 576,
+      "outcome": "ok",
+      "detail": "baseline: echo reply in 0.101 ms",
+      "reporter": null,
+      "next_hop_mtu": null
+    },
+    {
+      "size": 1038,
+      "outcome": "ok",
+      "detail": "echo reply in 0.016 ms",
+      "reporter": null,
+      "next_hop_mtu": null
+    },
+    {
+      "size": 1269,
+      "outcome": "ok",
+      "detail": "echo reply in 0.010 ms",
+      "reporter": null,
+      "next_hop_mtu": null
+    },
+    {
+      "size": 1384,
+      "outcome": "ok",
+      "detail": "echo reply in 0.009 ms",
+      "reporter": null,
+      "next_hop_mtu": null
+    },
+    {
+      "size": 1442,
+      "outcome": "timeout",
+      "detail": "no answer after 2 attempt(s)",
+      "reporter": null,
+      "next_hop_mtu": null
+    },
+    {
+      "size": 1413,
+      "outcome": "timeout",
+      "detail": "no answer after 2 attempt(s)",
+      "reporter": null,
+      "next_hop_mtu": null
+    },
+    {
+      "size": 1398,
+      "outcome": "ok",
+      "detail": "echo reply in 0.084 ms",
+      "reporter": null,
+      "next_hop_mtu": null
+    },
+    {
+      "size": 1405,
+      "outcome": "timeout",
+      "detail": "no answer after 2 attempt(s)",
+      "reporter": null,
+      "next_hop_mtu": null
+    },
+    {
+      "size": 1401,
+      "outcome": "timeout",
+      "detail": "no answer after 2 attempt(s)",
+      "reporter": null,
+      "next_hop_mtu": null
+    },
+    {
+      "size": 1399,
+      "outcome": "ok",
+      "detail": "echo reply in 0.084 ms",
+      "reporter": null,
+      "next_hop_mtu": null
+    },
+    {
+      "size": 1400,
+      "outcome": "ok",
+      "detail": "echo reply in 0.012 ms",
+      "reporter": null,
+      "next_hop_mtu": null
+    }
+  ],
+  "max_icmp_payload": 1372
+}

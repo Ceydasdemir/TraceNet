@@ -1,0 +1,27 @@
+# TraceNet isolated Linux sandbox VM (proposal section 3, "Isolated Test Infrastructure").
+#
+#   cd vm && vagrant up && vagrant ssh
+#   cd ~/tracenet-probe && sudo lab/setup_lab.sh && sudo lab/run_test_matrix.sh
+#
+# Every fault injection (tc/netem, iptables, blackhole routes) is executed
+# inside this VM, so the host machine and its physical network are never
+# touched.  Requires VirtualBox + Vagrant.  `vagrant destroy` removes it all.
+
+Vagrant.configure("2") do |config|
+  config.vm.box = "ubuntu/jammy64"            # Ubuntu 22.04 LTS
+  config.vm.hostname = "tracenet-sandbox"
+
+  # Host-only network: lets the host open .pcap files / ssh in, nothing else.
+  config.vm.network "private_network", ip: "192.168.56.18"
+
+  # The project folder is shared into the VM.
+  config.vm.synced_folder "..", "/home/vagrant/tracenet-probe"
+
+  config.vm.provider "virtualbox" do |vb|
+    vb.name = "tracenet-sandbox"
+    vb.memory = 1024
+    vb.cpus = 1
+  end
+
+  config.vm.provision "shell", path: "provision.sh"
+end

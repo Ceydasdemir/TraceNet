@@ -1,0 +1,6 @@
+TRACEROUTE to 10.18.3.2 (UDP mode)
+  1  10.18.1.1  0.069 ms  0.106 ms  0.123 ms
+  2  10.18.2.2  0.029 ms  0.041 ms  0.061 ms
+  3  10.18.3.2  0.026 ms  0.035 ms  0.085 ms
+--- stop: destination, reached=True
+[capture] /home/user/tracenet-probe/captures/03_traceroute_udp.pcap (1896 bytes)

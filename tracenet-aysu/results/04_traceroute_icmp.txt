@@ -1,0 +1,6 @@
+TRACEROUTE to 10.18.3.2 (ICMP mode)
+  1  10.18.1.1  0.071 ms  0.121 ms  0.142 ms
+  2  10.18.2.2  0.023 ms  0.040 ms  0.052 ms
+  3  10.18.3.2  0.021 ms  0.028 ms  0.032 ms
+--- stop: destination, reached=True
+[capture] /home/user/tracenet-probe/captures/04_traceroute_icmp.pcap (1812 bytes)

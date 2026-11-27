@@ -1,0 +1,1 @@
+!! 10_latency skipped: netem not available in this kernel
