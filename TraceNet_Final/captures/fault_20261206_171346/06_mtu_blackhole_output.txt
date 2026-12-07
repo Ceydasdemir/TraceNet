@@ -1,0 +1,73 @@
+
+=== TraceNet Live Network Diagnostic ===
+Probe Mode: LIVE
+DNS Mode: LIVE
+Target: 10.99.2.2
+
+Collecting Ping, Traceroute and PMTUD...
+
+=== Raw Probe Results ===
+Gateway: 192.168.1.1
+Gateway Reachable: True
+Packet Loss: 0.0 %
+Average RTT: 0.4 ms
+Path MTU: 1400
+Traceroute Reached Target: True
+
+Collecting LIVE DNS measurements...
+
+=== Integrated Network Metrics ===
+gateway_reachable: True
+internet_reachable: True
+packet_loss_percent: 0.0
+rtt_ms: 0.4
+path_mtu: 1400
+dns_success: True
+dns_resolver_results: {'8.8.8.8': True, '1.1.1.1': True}
+dns_response_time_ms: 48.12893225002313
+expected_mtu: 1500
+
+=== TraceNet Final Diagnostic Report ===
+Status: COMPLETED
+Detected Issues: ['PATH_MTU_CONSTRAINT']
+Root Cause: POSSIBLE_PATH_MTU_CONSTRAINT
+Severity: MEDIUM
+Description: The measured Path MTU is smaller than the configured expected MTU.
+Warnings: []
+Metrics Message Size: 53 bytes
+Diagnostic Message Size: 244 bytes
+
+TNDP Message Verification: PASSED
+TraceNet Live Diagnosis: COMPLETED
+PMTUD to 10.99.2.2 (mode=hdrincl, egress tn-h MTU 1500)
+   1. size 1500  -> timeout       no answer after 2 attempt(s)
+   2. size 576   -> ok            baseline: echo reply in 0.279 ms
+   3. size 1038  -> ok            echo reply in 0.048 ms
+   4. size 1269  -> ok            echo reply in 0.034 ms
+   5. size 1384  -> ok            echo reply in 0.032 ms
+   6. size 1442  -> timeout       no answer after 2 attempt(s)
+   7. size 1413  -> timeout       no answer after 2 attempt(s)
+   8. size 1398  -> ok            echo reply in 0.340 ms
+   9. size 1405  -> timeout       no answer after 2 attempt(s)
+  10. size 1401  -> timeout       no answer after 2 attempt(s)
+  11. size 1399  -> ok            echo reply in 0.324 ms
+  12. size 1400  -> ok            echo reply in 0.065 ms
+--- Path MTU = 1400 bytes (method: probe-search, max ICMP payload 1372), ICMP black hole suspected
+PMTUD to 10.99.2.2 (mode=sockopt, egress tn-h MTU 1500)
+   1. size 1500  -> timeout       no answer after 2 attempt(s)
+   2. size 576   -> ok            baseline: echo reply in 0.280 ms
+   3. size 1038  -> ok            echo reply in 0.072 ms
+   4. size 1269  -> ok            echo reply in 0.062 ms
+   5. size 1384  -> ok            echo reply in 0.072 ms
+   6. size 1442  -> timeout       no answer after 2 attempt(s)
+   7. size 1413  -> timeout       no answer after 2 attempt(s)
+   8. size 1398  -> ok            echo reply in 0.244 ms
+   9. size 1405  -> timeout       no answer after 2 attempt(s)
+  10. size 1401  -> timeout       no answer after 2 attempt(s)
+  11. size 1399  -> ok            echo reply in 0.374 ms
+  12. size 1400  -> ok            echo reply in 0.080 ms
+--- Path MTU = 1400 bytes (method: probe-search, max ICMP payload 1372), ICMP black hole suspected
+TRACEROUTE to 10.99.2.2 (UDP mode)
+  1  10.99.1.2  0.126 ms  0.148 ms  0.156 ms
+  2  10.99.2.2  0.033 ms  0.037 ms  0.042 ms
+--- stop: destination, reached=True

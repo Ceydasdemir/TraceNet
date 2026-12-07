@@ -1,0 +1,41 @@
+
+=== TraceNet Live Network Diagnostic ===
+Probe Mode: LIVE
+DNS Mode: LIVE
+Target: 8.8.8.8
+
+Collecting Ping, Traceroute and PMTUD...
+
+=== Raw Probe Results ===
+Gateway: 192.168.1.1
+Gateway Reachable: True
+Packet Loss: 0.0 %
+Average RTT: 29.573 ms
+Path MTU: 1492
+Traceroute Reached Target: True
+
+Collecting LIVE DNS measurements...
+
+=== Integrated Network Metrics ===
+gateway_reachable: True
+internet_reachable: True
+packet_loss_percent: 0.0
+rtt_ms: 29.573
+path_mtu: 1492
+dns_success: False
+dns_resolver_results: {'8.8.8.8': False, '1.1.1.1': False}
+dns_response_time_ms: None
+expected_mtu: 1500
+
+=== TraceNet Final Diagnostic Report ===
+Status: COMPLETED
+Detected Issues: ['DNS_FAILURE', 'ALL_DNS_RESOLVERS_FAILED', 'PATH_MTU_CONSTRAINT']
+Root Cause: POSSIBLE_DNS_CONNECTIVITY_FAILURE
+Severity: MEDIUM
+Description: All tested DNS resolvers failed. DNS connectivity, blocking, or resolver issues should be investigated.
+Warnings: []
+Metrics Message Size: 47 bytes
+Diagnostic Message Size: 329 bytes
+
+TNDP Message Verification: PASSED
+TraceNet Live Diagnosis: COMPLETED

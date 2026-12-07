@@ -1,0 +1,55 @@
+
+=== TraceNet Live Network Diagnostic ===
+Probe Mode: LIVE
+DNS Mode: LIVE
+Target: 10.99.2.2
+
+Collecting Ping, Traceroute and PMTUD...
+
+=== Raw Probe Results ===
+Gateway: 192.168.1.1
+Gateway Reachable: True
+Packet Loss: 0.0 %
+Average RTT: 0.343 ms
+Path MTU: 1400
+Traceroute Reached Target: True
+
+Collecting LIVE DNS measurements...
+
+=== Integrated Network Metrics ===
+gateway_reachable: True
+internet_reachable: True
+packet_loss_percent: 0.0
+rtt_ms: 0.343
+path_mtu: 1400
+dns_success: True
+dns_resolver_results: {'8.8.8.8': True, '1.1.1.1': True}
+dns_response_time_ms: 61.214462000037884
+expected_mtu: 1500
+
+=== TraceNet Final Diagnostic Report ===
+Status: COMPLETED
+Detected Issues: ['PATH_MTU_CONSTRAINT']
+Root Cause: POSSIBLE_PATH_MTU_CONSTRAINT
+Severity: MEDIUM
+Description: The measured Path MTU is smaller than the configured expected MTU.
+Warnings: []
+Metrics Message Size: 53 bytes
+Diagnostic Message Size: 244 bytes
+
+TNDP Message Verification: PASSED
+TraceNet Live Diagnosis: COMPLETED
+PMTUD to 10.99.2.2 (mode=hdrincl, egress tn-h MTU 1500)
+   1. size 1500  -> frag-needed   ICMP 3/4 next-hop MTU 1400 (quoted len 1500, DF=True) from 10.99.1.2
+   2. size 1400  -> ok            echo reply in 0.022 ms
+--- Path MTU = 1400 bytes (method: icmp-frag-needed, max ICMP payload 1372)
+    bottleneck reported by 10.99.1.2
+PMTUD to 10.99.2.2 (mode=sockopt, egress tn-h MTU 1500)
+   1. size 1500  -> frag-needed   ICMP 3/4 next-hop MTU 1400 (quoted len 1500, DF=True) from 10.99.1.2
+   2. size 1400  -> ok            echo reply in 0.017 ms
+--- Path MTU = 1400 bytes (method: icmp-frag-needed, max ICMP payload 1372)
+    bottleneck reported by 10.99.1.2
+TRACEROUTE to 10.99.2.2 (UDP mode)
+  1  10.99.1.2  0.046 ms  0.062 ms  0.068 ms
+  2  10.99.2.2  0.025 ms  0.028 ms  0.033 ms
+--- stop: destination, reached=True

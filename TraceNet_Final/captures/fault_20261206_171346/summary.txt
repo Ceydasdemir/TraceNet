@@ -1,0 +1,7 @@
+baseline       Root Cause: POSSIBLE_PATH_MTU_CONSTRAINT
+delay          Root Cause: POSSIBLE_PATH_MTU_CONSTRAINT
+loss           Root Cause: POSSIBLE_PATH_MTU_CONSTRAINT
+dns_block      Root Cause: POSSIBLE_DNS_CONNECTIVITY_FAILURE
+gateway        Root Cause: POSSIBLE_LOCAL_GATEWAY_FAILURE
+mtu            Root Cause: POSSIBLE_PATH_MTU_CONSTRAINT
+mtu_blackhole  Root Cause: POSSIBLE_PATH_MTU_CONSTRAINT

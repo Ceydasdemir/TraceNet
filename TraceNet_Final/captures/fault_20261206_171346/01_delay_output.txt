@@ -1,0 +1,44 @@
+
+=== TraceNet Live Network Diagnostic ===
+Probe Mode: LIVE
+DNS Mode: LIVE
+Target: 8.8.8.8
+
+Collecting Ping, Traceroute and PMTUD...
+
+=== Raw Probe Results ===
+Gateway: 192.168.1.1
+Gateway Reachable: True
+Packet Loss: 0.0 %
+Average RTT: 178.575 ms
+Path MTU: 1492
+Traceroute Reached Target: True
+
+Collecting LIVE DNS measurements...
+
+=== Integrated Network Metrics ===
+gateway_reachable: True
+internet_reachable: True
+packet_loss_percent: 0.0
+rtt_ms: 178.575
+path_mtu: 1492
+dns_success: True
+dns_resolver_results: {'8.8.8.8': True, '1.1.1.1': True}
+dns_response_time_ms: 202.96209524997266
+expected_mtu: 1500
+
+=== TraceNet Final Diagnostic Report ===
+Status: COMPLETED
+Detected Issues: ['PATH_MTU_CONSTRAINT', 'HIGH_LATENCY']
+Root Cause: POSSIBLE_PATH_MTU_CONSTRAINT
+Severity: MEDIUM
+Description: The measured Path MTU is smaller than the configured expected MTU.
+Warnings: []
+Metrics Message Size: 53 bytes
+Diagnostic Message Size: 260 bytes
+
+TNDP Message Verification: PASSED
+TraceNet Live Diagnosis: COMPLETED
+  seq=50  ttl=105 rtt=212.432 ms
+--- 8.8.8.8: 50 sent, 49 received, 2.0% loss, 0 late
+rtt min/avg/max/mdev = 156.082/193.444/223.735/18.179 ms, jitter 17.153 ms

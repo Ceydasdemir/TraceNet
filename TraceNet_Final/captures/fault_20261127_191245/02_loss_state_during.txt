@@ -1,0 +1,9 @@
+### tc qdisc (enp0s1)
+qdisc netem 8003: root refcnt 2 limit 1000 loss 10% seed 691866699221315486
+### ip route
+default via 192.168.1.1 dev enp0s1 proto dhcp src 192.168.1.36 metric 100 
+192.168.1.0/24 dev enp0s1 proto kernel scope link src 192.168.1.36 metric 100 
+192.168.1.1 dev enp0s1 proto dhcp scope link src 192.168.1.36 metric 100 
+### iptables OUTPUT
+-P OUTPUT ACCEPT
+### netns

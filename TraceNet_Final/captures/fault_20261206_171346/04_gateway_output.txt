@@ -1,0 +1,40 @@
+
+=== TraceNet Live Network Diagnostic ===
+Probe Mode: LIVE
+DNS Mode: LIVE
+Target: 8.8.8.8
+
+Collecting Ping, Traceroute and PMTUD...
+
+=== Raw Probe Results ===
+Gateway: 192.168.1.1
+Gateway Reachable: True
+Packet Loss: 100.0 %
+Average RTT: None ms
+Path MTU: None
+Traceroute Reached Target: False
+
+Collecting LIVE DNS measurements...
+
+=== Integrated Network Metrics ===
+gateway_reachable: False
+internet_reachable: False
+packet_loss_percent: 100.0
+path_mtu: None
+dns_success: False
+dns_resolver_results: {'8.8.8.8': False, '1.1.1.1': False}
+dns_response_time_ms: None
+expected_mtu: 1500
+
+=== TraceNet Final Diagnostic Report ===
+Status: COMPLETED
+Detected Issues: ['GATEWAY_UNREACHABLE', 'INTERNET_UNREACHABLE', 'DNS_FAILURE', 'ALL_DNS_RESOLVERS_FAILED', 'HIGH_PACKET_LOSS']
+Root Cause: POSSIBLE_LOCAL_GATEWAY_FAILURE
+Severity: HIGH
+Description: The local gateway is unreachable. Check the local network connection and gateway.
+Warnings: ['Path MTU could not be measured because the path is unreachable.', 'Network latency was not measured.']
+Metrics Message Size: 39 bytes
+Diagnostic Message Size: 448 bytes
+
+TNDP Message Verification: PASSED
+TraceNet Live Diagnosis: COMPLETED
